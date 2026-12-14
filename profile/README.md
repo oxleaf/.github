@@ -18,11 +18,12 @@ Oxleaf is a lightweight CMS built on [Laravel Rust](https://crates.io/crates/lar
 built-in MCP server and a CLI let an AI agent model content and run a site as well as a person can.
 It is free and open source, MIT licensed, and in alpha: the first beta is next.
 
-| Repository                                   | What it holds                                                     |
-| -------------------------------------------- | ----------------------------------------------------------------- |
-| [`cms`](https://github.com/oxleaf/cms)       | The CMS: the `oxleaf` crate, the admin and the `@oxleaf` packages |
-| [`money`](https://github.com/oxleaf/money)   | Exact money for Rust, used by Oxleaf Commerce                     |
-| [`skills`](https://github.com/oxleaf/skills) | The agent skills every Oxleaf repository installs                 |
+| Repository                                       | What it holds                                                     |
+| ------------------------------------------------ | ----------------------------------------------------------------- |
+| [`cms`](https://github.com/oxleaf/cms)           | The CMS: the `oxleaf` crate, the admin and the `@oxleaf` packages |
+| [`commerce`](https://github.com/oxleaf/commerce) | The e-commerce extension: catalogue, customers and prices         |
+| [`money`](https://github.com/oxleaf/money)       | Exact money for Rust, used by Oxleaf Commerce                     |
+| [`skills`](https://github.com/oxleaf/skills)     | The agent skills every Oxleaf repository installs                 |
 
 Bug fixes and performance improvements are welcome; read the
 [contributing guide](https://github.com/oxleaf/.github/blob/main/CONTRIBUTING.md) first. Security
