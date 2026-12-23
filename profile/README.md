@@ -16,7 +16,8 @@
 
 Oxleaf is a lightweight CMS built on [Laravel Rust](https://crates.io/crates/laravel-rust). A
 built-in MCP server and a CLI let an AI agent model content and run a site as well as a person can.
-It is free and open source, MIT licensed, and in alpha: the first beta is next.
+It is free and open source, MIT licensed, and in public beta. Start a site with
+`npm create oxleaf@latest my-site`.
 
 | Repository                                       | What it holds                                                     |
 | ------------------------------------------------ | ----------------------------------------------------------------- |
